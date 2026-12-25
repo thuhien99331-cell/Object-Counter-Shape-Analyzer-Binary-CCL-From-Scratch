@@ -10,3 +10,18 @@ data/synthetic/synth_hard_01.png,synthetic,hard,10,Varying object sizes + 25 sma
 data/synthetic/synth_hard_02.png,synthetic,hard,10,2 slightly touching circle pairs + 6 isolated shapes
 data/synthetic/synth_hard_03.png,synthetic,hard,11,Varying sizes + 20 specks + Gaussian noise sigma=15
 data/standard/coins.png,standard,medium,24,skimage.data.coins() standard benchmark image
+data/real/E1.jpg,real,easy,2,Separated coin faces on white background
+data/real/E2.jpg,real,easy,6,Separated ancient coins on dark background
+data/real/E3.png,real,hard,5,Coins on mixed backgrounds
+data/real/E4.jpg,real,easy,16,Separated coins of different sizes
+data/real/E5.jpg,real,medium,20,Various coin sizes and shapes with holes
+data/real/E6.jpg,real,hard,22,Overlapping coins on checkerboard background
+data/real/E7.webp,real,hard,18,Touching coins arranged in a triangle
+data/real/E8.webp,real,medium,9,Mixed geometric objects on dark background
+data/real/E9.jpg,real,medium,2,Reflective coins on textured dark background
+data/real/E10.webp,real,medium,11,Mixed geometric objects on white background
+data/real/E11.webp,real,easy,5,Separated geometric objects on white background
+data/real/E12.jpg,real,medium,13,Ancient coins with square holes on dark background
+data/real/E13.jpg,real,hard,14,Partially overlapping coins of various colors
+data/real/E14.jpg,real,hard,6,Overlapping ancient coins at different angles
+data/real/E15.jpg,real,hard,6,Overlapping coins on textured background
